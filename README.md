@@ -1,6 +1,7 @@
-# Sports Facility Booking
-
+# Sports Facility Booking (Assignment 1)
 A responsive, client-side web app for booking sports facilities. Members request slots, and a facility manager approves bookings and blocks time for maintenance. It is built with **semantic HTML, CSS and vanilla JavaScript only** and works without a backend.
+
+> **Looking for Assignment 2?** The PHP, SQLite and Fetch version (server, database, sign-in, tests) is in the [`Assignment-02`](Assignment-02/) folder. Its documentation is in [Assignment-02/README.md](Assignment-02/README.md). This README and the live demo below describe **Assignment 1**, the browser-only version.
 
 ---
 
@@ -17,7 +18,7 @@ A responsive, client-side web app for booking sports facilities. Members request
 9. [Requirements Coverage](#9-requirements-coverage)
 10. [Testing](#10-testing)
 11. [Limitations and Future Work](#11-limitations-and-future-work)
-12. [Attribution](#13-attribution)
+12. [Attribution](#12-attribution)
 
 ---
 
@@ -376,7 +377,7 @@ Manual tests carried out. Fill in the **Result** column after testing (✅ pass 
 | Item | Source / How it was used |
 |---|---|
 | Code | Written for this assignment using only HTML, CSS and vanilla JavaScript. No frameworks, templates or copied site code. |
-| AI assistance | `"Claude (Anthropic) was used to help write the requirements specification and to draft the initial code. I reviewed, tested and modified the code, and I can explain how it works.">` |
+| AI assistance | Claude (Anthropic) was used to help write the requirements specification and to draft the initial code. I reviewed, tested and modified the code, and I can explain how it works. |
 | Fonts | System font stack (`system-ui`, Segoe UI, Roboto). No external fonts. |
 | Icons / images | None used. Status symbols are text characters. |
 
