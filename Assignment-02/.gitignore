@@ -1,0 +1,9 @@
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+tests/tmp/
+tests/results.md
+.env
+tree.txt
+.DS_Store
+Thumbs.db
