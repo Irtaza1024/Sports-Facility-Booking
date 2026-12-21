@@ -322,36 +322,34 @@ The file is organised into numbered sections:
 
 ## 10. Testing
 
-Manual tests carried out. Fill in the **Result** column after testing (✅ pass / ❌ fail).
-
 | # | Test | Expected result | Result |
 |---|---|---|---|
-| 1 | Submit the booking form with all fields empty | Error messages appear next to the required fields; no booking is created | ☐ |
-| 2 | Enter an invalid email (for example `abc`) | Email error shown | ☐ |
-| 3 | Enter a name with numbers or symbols | Name pattern error shown | ☐ |
-| 4 | Choose a date in the past | Rejected with a clear message (the date picker also blocks it) | ☐ |
-| 5 | Choose a date more than 30 days ahead | Rejected | ☐ |
-| 6 | Book a time that overlaps an Approved or Pending booking | Conflict message and a suggested next slot | ☐ |
-| 7 | Book a time that overlaps a maintenance block | Conflict message naming the block | ☐ |
-| 8 | Book a 1-hour individual slot that is free | Booking is Approved automatically | ☐ |
-| 9 | Book a team booking | Booking is Pending (needs manager approval) | ☐ |
-| 10 | Book a 3-hour individual booking | Booking is Pending | ☐ |
-| 11 | Team booking without a team name or player count | Errors shown | ☐ |
-| 12 | Change duration and facility | Total cost updates immediately | ☐ |
-| 13 | Edit your own Pending booking to a conflicting time | Rejected with a conflict message | ☐ |
-| 14 | Cancel a booking more than 24 hours ahead | Free cancellation message | ☐ |
-| 15 | Cancel a booking within 24 hours of the start | 50% fee shown before confirming | ☐ |
-| 16 | Filter facilities with a capacity that nothing matches | "No facilities match your filters." | ☐ |
-| 17 | Filter bookings by a status or date with no results | Empty message shown | ☐ |
-| 18 | Switch role to Manager | Approve/Reject buttons and Maintenance section appear | ☐ |
-| 19 | Reject a booking with no reason | "Please enter a reason." error | ☐ |
-| 20 | Add a maintenance block that ends before it starts | Error shown | ☐ |
-| 21 | Add a maintenance block overlapping a booking | Warning panel lists affected bookings; "Go back" aborts | ☐ |
-| 22 | Reload the page | Data is kept (localStorage) | ☐ |
-| 23 | Click *Reset sample data* | Original sample data returns | ☐ |
-| 24 | Type `<b>test</b>` into a text field | Text is shown as plain text, not as HTML | ☐ |
-| 25 | Resize to 375 px, 768 px and 1280 px | Layout adapts with no sideways page scrolling | ☐ |
-| 26 | Use only the keyboard (Tab, Enter, Space) | All controls reachable; focus visible | ☐ |
+| 1 | Submit the booking form with all fields empty | Error messages appear next to the required fields; no booking is created | ✅ |
+| 2 | Enter an invalid email (for example `abc`) | Email error shown | ✅ |
+| 3 | Enter a name with numbers or symbols | Name pattern error shown | ✅ |
+| 4 | Choose a date in the past | Rejected with a clear message (the date picker also blocks it) | ✅ |
+| 5 | Choose a date more than 30 days ahead | Rejected | ✅ |
+| 6 | Book a time that overlaps an Approved or Pending booking | Conflict message and a suggested next slot | ✅ |
+| 7 | Book a time that overlaps a maintenance block | Conflict message naming the block | ✅ |
+| 8 | Book a 1-hour individual slot that is free | Booking is Approved automatically | ✅ |
+| 9 | Book a team booking | Booking is Pending (needs manager approval) | ✅ |
+| 10 | Book a 3-hour individual booking | Booking is Pending | ✅ |
+| 11 | Team booking without a team name or player count | Errors shown | ✅ |
+| 12 | Change duration and facility | Total cost updates immediately | ✅ |
+| 13 | Edit your own Pending booking to a conflicting time | Rejected with a conflict message | ✅ |
+| 14 | Cancel a booking more than 24 hours ahead | Free cancellation message | ✅ |
+| 15 | Cancel a booking within 24 hours of the start | 50% fee shown before confirming | ✅ |
+| 16 | Filter facilities with a capacity that nothing matches | "No facilities match your filters." | ✅ |
+| 17 | Filter bookings by a status or date with no results | Empty message shown | ✅ |
+| 18 | Switch role to Manager | Approve/Reject buttons and Maintenance section appear | ✅ |
+| 19 | Reject a booking with no reason | "Please enter a reason." error | ✅ |
+| 20 | Add a maintenance block that ends before it starts | Error shown | ✅ |
+| 21 | Add a maintenance block overlapping a booking | Warning panel lists affected bookings; "Go back" aborts | ✅ |
+| 22 | Reload the page | Data is kept (localStorage) | ✅ |
+| 23 | Click *Reset sample data* | Original sample data returns | ✅ |
+| 24 | Type `<b>test</b>` into a text field | Text is shown as plain text, not as HTML | ✅ |
+| 25 | Resize to 375 px, 768 px and 1280 px | Layout adapts with no sideways page scrolling | ✅ |
+| 26 | Use only the keyboard (Tab, Enter, Space) | All controls reachable; focus visible | ✅ |
 
 ---
 
